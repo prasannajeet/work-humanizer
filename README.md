@@ -43,6 +43,8 @@ Copy the `skills/work-humanizer` folder into your agent's skills folder:
 
 Or with the [Skills CLI](https://skills.sh): `npx skills add phuryn/work-humanizer`.
 
+As a [Hermes Agent](https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins) plugin: `hermes plugins install prasannajeet/work-humanizer --enable`. Hermes reads `plugin.json` at the repository root, an [Agent Plugins](https://agent-plugins.org/specification) manifest with the same fields as the Claude one, and loads the skill as `work-humanizer:work-humanizer`.
+
 ## Use
 
 ```text
@@ -77,7 +79,8 @@ Caveats: small samples (12 texts on the scoreboard, 56 across all sets, 4 for th
 skills/work-humanizer/        the skill: SKILL.md, tells.md (word lists), check.py (mechanical sweep)
 examples/             short before-and-after examples from the test
 evidence/             method, results, raw data, judge verdicts, fact checks, scripts to reproduce
-tests/                unit tests for check.py
+tests/                unit tests for check.py and the plugin manifests
+plugin.json           Agent Plugins manifest, read by Hermes Agent
 ```
 
 ## Credits

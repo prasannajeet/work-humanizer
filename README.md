@@ -33,7 +33,7 @@ One brief, checked by hand against it, so read it as an illustration rather than
 
 ## Install
 
-### As a plugin: Claude Code, the Claude apps and Cursor
+### As a plugin: Claude Code, the Claude apps, Cursor and Hermes Agent
 
 Installed as a plugin, work-humanizer updates from this repository, so you don't copy the folder again after each change.
 
@@ -43,6 +43,7 @@ Installed as a plugin, work-humanizer updates from this repository, so you don't
 | Claude on the web and desktop (paid plans) | **Customize → Plugins → Add → Add marketplace → Add from a repository**, enter `phuryn/work-humanizer`, then add `work-humanizer`. It also syncs to Claude Code when you sign in with the same account. | Not documented yet |
 | Cursor (Teams and Enterprise) | **Dashboard → Plugins & MCPs → Add Marketplace → Import from Repo** with this repository's URL | **Refresh** on the marketplace |
 | Cursor (any plan) | Copy `skills/work-humanizer` to `~/.cursor/plugins/local/work-humanizer` and reload Cursor | Copy it again |
+| [Hermes Agent](https://hermes-agent.nousresearch.com/docs/user-guide/features/plugins) | `hermes plugins install phuryn/work-humanizer --enable`. Hermes reads `plugin.json` at the repository root, an [Agent Plugins](https://agent-plugins.org/specification) manifest, and loads the skill as `work-humanizer:work-humanizer` | `hermes plugins auto-update on` (the gateway pulls new commits about once a day), or run `hermes plugins update work-humanizer` |
 
 The plugin has no version number, so each commit to `main` counts as a new version.
 
@@ -92,7 +93,8 @@ Caveats: small samples (12 texts on the scoreboard, 56 across all sets, 4 for th
 skills/work-humanizer/        the skill: SKILL.md, tells.md (word lists), check.py (mechanical sweep)
 examples/             short before-and-after examples from the test
 evidence/             method, results, raw data, judge verdicts, fact checks, scripts to reproduce
-tests/                unit tests for check.py
+tests/                unit tests for check.py and the plugin manifests
+plugin.json           Agent Plugins manifest, read by Hermes Agent
 ```
 
 ## Credits

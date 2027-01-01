@@ -8,7 +8,7 @@
       "name": "work-humanizer",
       "source": {
         "source": "local",
-        "path": "./skills/work-humanizer"
+        "path": "./"
       },
       "category": "Writing",
       "policy": {

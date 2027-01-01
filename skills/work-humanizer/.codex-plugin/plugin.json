@@ -1,0 +1,12 @@
+{
+  "name": "work-humanizer",
+  "version": "1.0.0",
+  "description": "Edits AI-sounding work writing without changing meaning or commitments.",
+  "author": {
+    "name": "Pawel Huryn"
+  },
+  "license": "MIT",
+  "skills": [
+    "./"
+  ]
+}

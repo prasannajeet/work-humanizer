@@ -1,0 +1,20 @@
+{
+  "name": "work-humanizer",
+  "interface": {
+    "displayName": "Work Humanizer"
+  },
+  "plugins": [
+    {
+      "name": "work-humanizer",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "category": "Writing",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    }
+  ]
+}

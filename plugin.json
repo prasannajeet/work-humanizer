@@ -14,5 +14,20 @@
     "humanizer",
     "editing",
     "ai-writing"
-  ]
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Work Humanizer",
+        "shortDescription": "Edits work writing to sound clear and human without changing meaning.",
+        "longDescription": "Edits AI-sounding work writing so it reads like a careful person wrote it, without changing what it says or commits to. Supports rewrite and interview modes, plus writing from the writer's own notes.",
+        "developerName": "Pawel Huryn",
+        "category": "Writing",
+        "capabilities": [
+          "Read",
+          "Write"
+        ]
+      }
+    }
+  }
 }

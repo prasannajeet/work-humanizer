@@ -1,0 +1,16 @@
+{
+  "name": "work-humanizer",
+  "interface": {
+    "displayName": "Work Humanizer"
+  },
+  "plugins": [
+    {
+      "name": "work-humanizer",
+      "source": {
+        "source": "local",
+        "path": "./skills/work-humanizer"
+      },
+      "category": "Writing"
+    }
+  ]
+}
